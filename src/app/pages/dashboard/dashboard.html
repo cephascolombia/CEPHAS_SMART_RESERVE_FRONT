@@ -1,0 +1,265 @@
+<!-- TopNavBar (Mobile Only) -->
+<header class="md:hidden w-full h-16 sticky top-0 z-40 bg-surface dark:bg-on-primary-fixed flex flex-col justify-center">
+  <div class="flex justify-between items-center px-gutter w-full">
+    <span class="font-headline-md text-headline-md font-bold text-on-surface dark:text-on-secondary-fixed">SmartReserve</span>
+    <div class="flex items-center gap-sm">
+      <span class="material-symbols-outlined text-secondary dark:text-secondary-fixed hover:bg-surface-container-low dark:hover:bg-on-primary-fixed-variant transition-colors p-sm rounded-full cursor-pointer active:scale-95 duration-150">notifications</span>
+      <span class="material-symbols-outlined text-secondary dark:text-secondary-fixed hover:bg-surface-container-low dark:hover:bg-on-primary-fixed-variant transition-colors p-sm rounded-full cursor-pointer active:scale-95 duration-150">settings</span>
+      <img alt="User profile photo" class="w-8 h-8 rounded-full object-cover border border-outline-variant ml-2" data-alt="A small circular avatar placeholder image showing a professional headshot or geometric logo pattern in modern blues and whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQaWHEWeJI9KzBxxywL85z45bAeKc_p-LZqFcTZpWCaWmBX15-PVQsu_KuHr6kd3iMfzUn78htddMBVfQebYW6H8ZL6odW-kbo-Sof5jWDWoC6PfLXscJYbht9usj0rUEVVKwwPxHx9igcu1wg5QwBaclo-8tKF91b1OuAmT10MkiEYTpCe5mnGy9ezgSO-pTO8EJjAdP0qLUqNjxYf0tLasYKwVC1Og4RVYPinHiqN0fdLjpO_VHDLw">
+    </div>
+  </div>
+</header>
+<div class="app-container">
+  <!-- SideNavBar (Desktop Only) -->
+  <nav class="hidden md:flex flex-col h-screen w-64 fixed left-0 top-0 z-50 bg-surface-container-low dark:bg-primary-container border-r border-outline-variant dark:border-on-primary-fixed-variant p-sm gap-base">
+    <!-- Header -->
+    <div class="flex items-center gap-sm mb-lg px-sm pt-sm">
+      <img alt="Organization Logo" class="w-10 h-10 rounded-lg object-cover bg-surface-container-highest" data-alt="A clean, modern corporate logo icon in shades of primary blue against a white background, signifying professional software." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQ0BFE-b9fZFBE2VMVNwXQevKp64DYypgz4W3vUMBCEYnEAha-NPEzt8gIj9Vnwvx-zJuj1ZsDREuVcoCyZiaPuZtTLR57wbAbEgB0JfB-29yfpTuEQypm1AvwA_h0_2LcBoyKCdY4wvGZUr47Rc6w6MF_6LcY14q8J_AKaztBXmdaMFSdcjimROaMHzPqhco5r5yW2lX_EGKRRsQ7yxxaX5-VUeh1uWSp0da5WzKf3xu3r-wOnBFxkw">
+      <div class="flex flex-col">
+        <span class="font-headline-sm text-headline-md font-bold text-on-surface dark:text-on-secondary-fixed">SmartReserve Admin</span>
+        <span class="font-label-sm text-label-sm text-on-surface-variant">Scheduling Suite</span>
+      </div>
+    </div>
+    <!-- Primary Nav -->
+    <div class="flex flex-col gap-xs flex-1">
+      <!-- Dashboard (Active) -->
+      <a class="flex items-center gap-sm p-sm bg-surface-container-highest dark:bg-on-secondary-fixed-variant text-on-secondary-fixed dark:text-secondary-fixed font-semibold rounded-lg hover:bg-surface-container dark:hover:bg-on-primary-fixed-variant transition-all active:translate-x-1 duration-200" href="#">
+        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+        <span class="font-label-md text-label-md">Dashboard</span>
+      </a>
+      <!-- Clients -->
+      <a class="flex items-center gap-sm p-sm text-on-surface-variant dark:text-on-primary-container rounded-lg hover:bg-surface-container dark:hover:bg-on-primary-fixed-variant transition-all active:translate-x-1 duration-200" href="#">
+        <span class="material-symbols-outlined">group</span>
+        <span class="font-label-md text-label-md">Clients</span>
+      </a>
+      <!-- Employees -->
+      <a class="flex items-center gap-sm p-sm text-on-surface-variant dark:text-on-primary-container rounded-lg hover:bg-surface-container dark:hover:bg-on-primary-fixed-variant transition-all active:translate-x-1 duration-200" href="#">
+        <span class="material-symbols-outlined">badge</span>
+        <span class="font-label-md text-label-md">Employees</span>
+      </a>
+      <!-- Settings -->
+      <a class="flex items-center gap-sm p-sm text-on-surface-variant dark:text-on-primary-container rounded-lg hover:bg-surface-container dark:hover:bg-on-primary-fixed-variant transition-all active:translate-x-1 duration-200" href="#">
+        <span class="material-symbols-outlined">settings</span>
+        <span class="font-label-md text-label-md">Settings</span>
+      </a>
+    </div>
+    <!-- CTA -->
+    <button class="w-full bg-secondary text-on-primary font-label-md text-label-md py-sm rounded-lg hover:brightness-90 transition-all flex justify-center items-center gap-xs mb-md active:scale-95 duration-150">
+      <span class="material-symbols-outlined text-[20px]">add</span>
+      New Appointment
+    </button>
+    <!-- Footer Nav -->
+    <div class="flex flex-col gap-xs border-t border-outline-variant dark:border-on-primary-fixed-variant pt-sm">
+      <a class="flex items-center gap-sm p-sm text-on-surface-variant dark:text-on-primary-container rounded-lg hover:bg-surface-container dark:hover:bg-on-primary-fixed-variant transition-all active:translate-x-1 duration-200" href="#">
+        <span class="material-symbols-outlined">help</span>
+        <span class="font-label-md text-label-md">Help Center</span>
+      </a>
+      <a class="flex items-center gap-sm p-sm text-on-surface-variant dark:text-on-primary-container rounded-lg hover:bg-surface-container dark:hover:bg-on-primary-fixed-variant transition-all active:translate-x-1 duration-200" href="#">
+        <span class="material-symbols-outlined">logout</span>
+        <span class="font-label-md text-label-md">Logout</span>
+      </a>
+    </div>
+  </nav>
+  <!-- Main Content Area -->
+  <main class="main-content flex-1 p-gutter md:p-lg bg-background">
+    <div class="max-w-container-max mx-auto w-full flex flex-col gap-lg">
+      <!-- Page Header -->
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-sm">
+        <div>
+          <h1 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-on-surface font-bold">Good morning, Sarah.</h1>
+          <p class="font-body-lg text-body-lg text-on-surface-variant mt-2">Here's what's happening at your clinic today.</p>
+        </div>
+        <div class="flex gap-sm">
+          <button class="flex items-center gap-xs border border-outline-variant bg-surface-container-lowest text-on-surface font-label-md text-label-md px-md py-sm rounded-lg hover:bg-surface-container-low transition-colors">
+            <span class="material-symbols-outlined text-[20px]">calendar_today</span>
+            Today
+          </button>
+        </div>
+      </div>
+      <!-- Metrics Bento Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-md">
+        <!-- Metric Card 1 -->
+        <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md flex flex-col justify-between hover:shadow-[0px_4px_12px_rgba(15,23,42,0.05)] transition-shadow">
+          <div class="flex justify-between items-start">
+            <span class="font-label-md text-label-md text-on-surface-variant uppercase">Total Appointments</span>
+            <span class="material-symbols-outlined text-secondary bg-surface-container-high p-2 rounded-lg">event_available</span>
+          </div>
+          <div class="mt-lg">
+            <span class="font-headline-lg text-headline-lg text-on-surface block">124</span>
+            <span class="font-body-sm text-body-sm text-secondary flex items-center gap-1 mt-1">
+              <span class="material-symbols-outlined text-[16px]">arrow_upward</span>
+              12% from last week
+            </span>
+          </div>
+        </div>
+        <!-- Metric Card 2 -->
+        <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md flex flex-col justify-between hover:shadow-[0px_4px_12px_rgba(15,23,42,0.05)] transition-shadow">
+          <div class="flex justify-between items-start">
+            <span class="font-label-md text-label-md text-on-surface-variant uppercase">New Clients</span>
+            <span class="material-symbols-outlined text-secondary bg-surface-container-high p-2 rounded-lg">person_add</span>
+          </div>
+          <div class="mt-lg">
+            <span class="font-headline-lg text-headline-lg text-on-surface block">18</span>
+            <span class="font-body-sm text-body-sm text-secondary flex items-center gap-1 mt-1">
+              <span class="material-symbols-outlined text-[16px]">arrow_upward</span>
+              4% from last week
+            </span>
+          </div>
+        </div>
+        <!-- Metric Card 3 -->
+        <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md flex flex-col justify-between hover:shadow-[0px_4px_12px_rgba(15,23,42,0.05)] transition-shadow">
+          <div class="flex justify-between items-start">
+            <span class="font-label-md text-label-md text-on-surface-variant uppercase">Revenue</span>
+            <span class="material-symbols-outlined text-secondary bg-surface-container-high p-2 rounded-lg">payments</span>
+          </div>
+          <div class="mt-lg">
+            <span class="font-headline-lg text-headline-lg text-on-surface block">$8,450</span>
+            <span class="font-body-sm text-body-sm text-error flex items-center gap-1 mt-1">
+              <span class="material-symbols-outlined text-[16px]">arrow_downward</span>
+              2% from last week
+            </span>
+          </div>
+        </div>
+        <!-- Metric Card 4 -->
+        <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md flex flex-col justify-between hover:shadow-[0px_4px_12px_rgba(15,23,42,0.05)] transition-shadow">
+          <div class="flex justify-between items-start">
+            <span class="font-label-md text-label-md text-on-surface-variant uppercase">Efficiency</span>
+            <span class="material-symbols-outlined text-secondary bg-surface-container-high p-2 rounded-lg">speed</span>
+          </div>
+          <div class="mt-lg">
+            <span class="font-headline-lg text-headline-lg text-on-surface block">92%</span>
+            <span class="font-body-sm text-body-sm text-on-surface-variant mt-1 block">Slot utilization rate</span>
+          </div>
+        </div>
+      </div>
+      <!-- Main Content Grid Layout -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-md">
+        <!-- Left Column: Upcoming Appointments List (Takes 2 cols on LG) -->
+        <div class="lg:col-span-2 bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden flex flex-col">
+          <!-- Header -->
+          <div class="flex justify-between items-center p-md border-b border-outline-variant bg-surface-bright">
+            <h2 class="font-headline-md text-headline-md text-on-surface">Upcoming Appointments</h2>
+            <button class="text-secondary font-label-md text-label-md hover:underline flex items-center gap-xs">
+              View Full Calendar <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+            </button>
+          </div>
+          <!-- Table/List Area -->
+          <div class="flex-1 overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-surface-bright border-b border-outline-variant">
+                <tr>
+                  <th class="p-sm font-label-sm text-label-sm text-on-surface-variant uppercase font-medium w-1/4 pl-md">Time</th>
+                  <th class="p-sm font-label-sm text-label-sm text-on-surface-variant uppercase font-medium w-1/3">Client</th>
+                  <th class="p-sm font-label-sm text-label-sm text-on-surface-variant uppercase font-medium w-1/4">Service</th>
+                  <th class="p-sm font-label-sm text-label-sm text-on-surface-variant uppercase font-medium w-1/6 pr-md text-right">Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <!-- Row 1 -->
+                <tr class="border-b border-outline-variant hover:bg-surface-container-low transition-colors group cursor-pointer h-14">
+                  <td class="p-sm pl-md font-body-md text-body-md text-on-surface">
+                    <div class="flex items-center gap-sm">
+                      <div class="w-1 h-full bg-secondary rounded-full hidden group-hover:block absolute left-0"></div>
+                      09:00 AM
+                    </div>
+                  </td>
+                  <td class="p-sm">
+                    <div class="flex items-center gap-sm">
+                      <div class="w-8 h-8 rounded-full bg-surface-container-high text-secondary flex items-center justify-center font-label-sm font-bold">JD</div>
+                      <span class="font-body-md text-body-md text-on-surface font-medium">John Doe</span>
+                    </div>
+                  </td>
+                  <td class="p-sm font-body-sm text-body-sm text-on-surface-variant">Initial Consultation</td>
+                  <td class="p-sm pr-md text-right">
+                    <span class="inline-flex items-center px-2 py-1 rounded-full bg-surface-container-highest text-secondary font-label-sm text-[10px] uppercase">Confirmed</span>
+                  </td>
+                </tr>
+                <!-- Row 2 -->
+                <tr class="border-b border-outline-variant hover:bg-surface-container-low transition-colors group cursor-pointer h-14">
+                  <td class="p-sm pl-md font-body-md text-body-md text-on-surface">
+                    <div class="flex items-center gap-sm">
+                      <div class="w-1 h-full bg-secondary rounded-full hidden group-hover:block absolute left-0"></div>
+                      10:30 AM
+                    </div>
+                  </td>
+                  <td class="p-sm">
+                    <div class="flex items-center gap-sm">
+                      <div class="w-8 h-8 rounded-full bg-surface-container-high text-secondary flex items-center justify-center font-label-sm font-bold">AS</div>
+                      <span class="font-body-md text-body-md text-on-surface font-medium">Alice Smith</span>
+                    </div>
+                  </td>
+                  <td class="p-sm font-body-sm text-body-sm text-on-surface-variant">Follow-up Review</td>
+                  <td class="p-sm pr-md text-right">
+                    <span class="inline-flex items-center px-2 py-1 rounded-full bg-error-container text-on-error-container font-label-sm text-[10px] uppercase">Pending</span>
+                  </td>
+                </tr>
+                <!-- Row 3 -->
+                <tr class="border-b border-outline-variant hover:bg-surface-container-low transition-colors group cursor-pointer h-14">
+                  <td class="p-sm pl-md font-body-md text-body-md text-on-surface">
+                    <div class="flex items-center gap-sm">
+                      <div class="w-1 h-full bg-secondary rounded-full hidden group-hover:block absolute left-0"></div>
+                      01:15 PM
+                    </div>
+                  </td>
+                  <td class="p-sm">
+                    <div class="flex items-center gap-sm">
+                      <div class="w-8 h-8 rounded-full bg-surface-container-high text-secondary flex items-center justify-center font-label-sm font-bold">BW</div>
+                      <span class="font-body-md text-body-md text-on-surface font-medium">Bob Williams</span>
+                    </div>
+                  </td>
+                  <td class="p-sm font-body-sm text-body-sm text-on-surface-variant">Routine Check</td>
+                  <td class="p-sm pr-md text-right">
+                    <span class="inline-flex items-center px-2 py-1 rounded-full bg-surface-container-highest text-secondary font-label-sm text-[10px] uppercase">Confirmed</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <!-- Right Column: Quick Actions & Context -->
+        <div class="flex flex-col gap-md">
+          <!-- Quick Actions Glassmorphism Card -->
+          <div class="bg-surface-container-lowest/80 backdrop-blur-md border border-outline-variant rounded-xl p-md shadow-[0px_4px_12px_rgba(15,23,42,0.02)]">
+            <h3 class="font-headline-md text-headline-md text-on-surface mb-md">Quick Actions</h3>
+            <div class="flex flex-col gap-sm">
+              <button class="w-full flex items-center justify-between p-sm border border-outline-variant rounded-lg hover:border-secondary hover:bg-surface-container-low transition-all text-left group active:bg-surface-container-highest">
+                <div class="flex items-center gap-sm">
+                  <span class="material-symbols-outlined text-secondary">add_circle</span>
+                  <span class="font-label-md text-label-md text-on-surface group-hover:text-secondary">Book Appointment</span>
+                </div>
+                <span class="material-symbols-outlined text-outline-variant group-hover:text-secondary opacity-0 group-hover:opacity-100 transition-opacity">chevron_right</span>
+              </button>
+              <button class="w-full flex items-center justify-between p-sm border border-outline-variant rounded-lg hover:border-secondary hover:bg-surface-container-low transition-all text-left group active:bg-surface-container-highest">
+                <div class="flex items-center gap-sm">
+                  <span class="material-symbols-outlined text-secondary">person_add</span>
+                  <span class="font-label-md text-label-md text-on-surface group-hover:text-secondary">Add New Client</span>
+                </div>
+                <span class="material-symbols-outlined text-outline-variant group-hover:text-secondary opacity-0 group-hover:opacity-100 transition-opacity">chevron_right</span>
+              </button>
+              <button class="w-full flex items-center justify-between p-sm border border-outline-variant rounded-lg hover:border-secondary hover:bg-surface-container-low transition-all text-left group active:bg-surface-container-highest">
+                <div class="flex items-center gap-sm">
+                  <span class="material-symbols-outlined text-secondary">mail</span>
+                  <span class="font-label-md text-label-md text-on-surface group-hover:text-secondary">Send Reminders</span>
+                </div>
+                <span class="material-symbols-outlined text-outline-variant group-hover:text-secondary opacity-0 group-hover:opacity-100 transition-opacity">chevron_right</span>
+              </button>
+            </div>
+          </div>
+          <!-- Atmospheric / Brand Image Area -->
+          <div class="flex-1 rounded-xl overflow-hidden border border-outline-variant relative min-h-[200px]">
+            <div class="w-full h-full bg-cover bg-center absolute inset-0" data-alt="A soft, abstract geometric pattern in light professional blues and whites, suggesting organization, scheduling, and smooth workflow in a modern corporate setting. Subtle gradients." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBg8mAOzQNaYc88HlNzFdeTZGqs-llGHstM25YaTHN2OiTUF3K9nx42e66vHMBDB7E4LuSLj_YMFQ-jzLhktVWgnFPAlg-DHNi6hs-vo18rWApoWzCqstshG3AsAXLQdGS1hzdiKd5AjoZ0vFdgQcFMXxsO6ur5HrI-uSa6zZD61m2BV4vBv40sxfj-gzFCGVXlWbmHZaxc7v_RsG2U74tv66sEh8jI0TUm65LUDMNegBYk5DpqLv9riA')"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/90 to-transparent flex items-end p-md">
+              <div>
+                <span class="font-label-md text-label-md text-secondary block mb-1">System Status</span>
+                <span class="font-body-sm text-body-sm text-on-surface flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-secondary animate-pulse block"></span>
+                  All services operational
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>

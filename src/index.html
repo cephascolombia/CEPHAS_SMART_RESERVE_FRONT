@@ -1,13 +1,135 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="light">
+
 <head>
   <meta charset="utf-8">
   <title>FRONTSMARTRESERVE</title>
   <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "outline-variant": "#c6c6cd",
+            "surface-container-lowest": "#ffffff",
+            "tertiary": "#000000",
+            "on-primary-fixed": "#131b2e",
+            "secondary": "#0051d5",
+            "on-tertiary": "#ffffff",
+            "surface-container-high": "#dce9ff",
+            "primary-container": "#131b2e",
+            "surface-bright": "#f8f9ff",
+            "inverse-primary": "#bec6e0",
+            "on-error": "#ffffff",
+            "on-surface-variant": "#45464d",
+            "on-primary": "#ffffff",
+            "surface": "#f8f9ff",
+            "on-error-container": "#93000a",
+            "surface-dim": "#cbdbf5",
+            "on-secondary-fixed-variant": "#003ea8",
+            "on-surface": "#0b1c30",
+            "surface-container-highest": "#d3e4fe",
+            "on-secondary-fixed": "#00174b",
+            "on-secondary-container": "#fefcff",
+            "primary-fixed-dim": "#bec6e0",
+            "inverse-on-surface": "#eaf1ff",
+            "background": "#f8f9ff",
+            "surface-tint": "#565e74",
+            "outline": "#76777d",
+            "error": "#ba1a1a",
+            "on-tertiary-container": "#818486",
+            "tertiary-container": "#191c1e",
+            "on-primary-container": "#7c839b",
+            "error-container": "#ffdad6",
+            "tertiary-fixed-dim": "#c4c7c9",
+            "secondary-fixed": "#dbe1ff",
+            "primary": "#000000",
+            "surface-container-low": "#eff4ff",
+            "inverse-surface": "#213145",
+            "primary-fixed": "#dae2fd",
+            "on-tertiary-fixed": "#191c1e",
+            "secondary-container": "#316bf3",
+            "on-tertiary-fixed-variant": "#444749",
+            "on-secondary": "#ffffff",
+            "secondary-fixed-dim": "#b4c5ff",
+            "surface-variant": "#d3e4fe",
+            "on-primary-fixed-variant": "#3f465c",
+            "tertiary-fixed": "#e0e3e5",
+            "on-background": "#0b1c30",
+            "surface-container": "#e5eeff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "container-max": "1280px",
+            "md": "24px",
+            "gutter": "24px",
+            "lg": "48px",
+            "xs": "4px",
+            "xl": "80px",
+            "sm": "12px",
+            "base": "8px"
+          },
+          "fontFamily": {
+            "label-sm": ["Work Sans"],
+            "headline-xl-mobile": ["Work Sans"],
+            "body-sm": ["Work Sans"],
+            "body-md": ["Work Sans"],
+            "headline-md": ["Work Sans"],
+            "headline-lg": ["Work Sans"],
+            "headline-xl": ["Work Sans"],
+            "label-md": ["Work Sans"],
+            "body-lg": ["Work Sans"],
+            "headline-lg-mobile": ["Work Sans"]
+          },
+          "fontSize": {
+            "label-sm": ["12px", { "lineHeight": "1", "fontWeight": "500" }],
+            "headline-xl-mobile": ["36px", { "lineHeight": "1.1", "fontWeight": "700" }],
+            "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+            "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+            "headline-lg": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "headline-xl": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-md": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "1.2", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+  <style type="text/tailwindcss">
+    @layer components {
+      .pro-input {
+        @apply border border-outline-variant focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-all duration-200;
+      }
+      .pro-btn-primary {
+        @apply bg-secondary text-on-primary rounded-DEFAULT hover:bg-[#003ea8] hover:shadow-md active:bg-[#00174b] transition-all duration-200 font-semibold;
+      }
+      .glass-card {
+        @apply bg-surface/80 backdrop-blur-md;
+      }
+    }
+  </style>
 </head>
-<body>
+
+<body class="min-h-screen text-on-surface antialiased bg-background">
   <app-root></app-root>
 </body>
+
 </html>

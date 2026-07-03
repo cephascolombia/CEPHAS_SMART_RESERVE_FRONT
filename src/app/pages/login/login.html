@@ -1,0 +1,79 @@
+<!-- Login Container -->
+<main class="w-full max-w-md mx-auto min-h-screen flex items-center justify-center">
+  <!-- Glassmorphism Card -->
+  <div class="glass-card rounded-xl border border-outline-variant shadow-[0_4px_12px_rgba(15,23,42,0.05)] overflow-hidden">
+    <div class="p-lg">
+      <!-- Header / Logo -->
+      <div class="text-center mb-lg">
+        <h1 class="font-headline-xl text-headline-xl text-secondary mb-xs tracking-tight">SmartReserve</h1>
+        <p class="font-body-md text-body-md text-on-surface-variant">Sign in to your scheduling suite</p>
+      </div>
+      <!-- Form -->
+      <form class="space-y-sm" [formGroup]="loginForm" (ngSubmit)="onLogin()">
+        
+        <!-- Global Error Message -->
+        @if (errorMessage()) {
+          <div class="flex items-center gap-3 bg-error-container/40 border border-error/30 text-on-error-container p-4 rounded-xl shadow-sm mb-4 animate-[fadeIn_0.3s_ease-out]">
+            <div class="flex-shrink-0 bg-error/10 p-1.5 rounded-full flex items-center justify-center text-error">
+              <span class="material-symbols-outlined text-[20px]">warning</span>
+            </div>
+            <div class="flex-1 font-body-sm text-sm">
+              {{ errorMessage() }}
+            </div>
+            <button type="button" (click)="errorMessage.set(null)" class="flex-shrink-0 opacity-70 hover:opacity-100 hover:bg-error/10 p-1 rounded-full transition-all flex items-center justify-center">
+              <span class="material-symbols-outlined text-[18px]">close</span>
+            </button>
+          </div>
+        }
+
+        <!-- Email Field -->
+        <div class="flex flex-col gap-xs">
+          <label class="font-label-md text-label-md text-on-surface" for="email">Email address</label>
+          <div class="relative">
+            <div class="absolute inset-y-0 left-0 pl-sm flex items-center pointer-events-none text-on-surface-variant">
+              <span class="material-symbols-outlined text-[20px]" data-icon="mail">mail</span>
+            </div>
+            <input formControlName="email" autocomplete="email" class="pro-input block w-full pl-10 rounded-DEFAULT bg-surface-container-lowest font-body-md text-body-md text-on-surface placeholder-on-tertiary-container" id="email" type="email" placeholder="name@company.com">
+          </div>
+          @if (loginForm.get('email')?.invalid && loginForm.get('email')?.touched) {
+            <span class="text-error text-xs font-medium">Please enter a valid email address.</span>
+          }
+        </div>
+        <!-- Password Field -->
+        <div class="flex flex-col gap-xs mt-md">
+          <div class="flex items-center justify-between">
+            <label class="font-label-md text-label-md text-on-surface" for="password">Password</label>
+            <a class="font-label-sm text-label-sm text-secondary hover:text-on-secondary-fixed-variant transition-colors" href="#">Forgot password?</a>
+          </div>
+          <div class="relative">
+            <div class="absolute inset-y-0 left-0 pl-sm flex items-center pointer-events-none text-on-surface-variant">
+              <span class="material-symbols-outlined text-[20px]" data-icon="lock">lock</span>
+            </div>
+            <input formControlName="password" autocomplete="current-password" class="pro-input block w-full pl-10 rounded-DEFAULT bg-surface-container-lowest font-body-md text-body-md text-on-surface placeholder-on-tertiary-container" id="password" type="password" placeholder="••••••••">
+          </div>
+          @if (loginForm.get('password')?.invalid && loginForm.get('password')?.touched) {
+            <span class="text-error text-xs font-medium">Password is required.</span>
+          }
+        </div>
+        
+        <!-- Submit Button -->
+        <div class="pt-sm mt-md">
+          <button class="pro-btn-primary w-full flex justify-center items-center h-[44px] font-label-md text-label-md" type="submit" [disabled]="isLoading()">
+            @if (isLoading()) {
+              <span class="material-symbols-outlined animate-spin mr-2">progress_activity</span> Logging in...
+            } @else {
+              Sign In
+            }
+          </button>
+        </div>
+      </form>
+    </div>
+    <!-- Footer area of card -->
+    <div class="bg-surface-container-low px-lg py-md border-t border-outline-variant text-center">
+      <p class="font-body-sm text-body-sm text-on-surface-variant">
+        Don't have an account? 
+        <a class="font-label-md text-label-md text-secondary hover:text-on-secondary-fixed-variant transition-colors" href="#">Contact Support</a>
+      </p>
+    </div>
+  </div>
+</main>

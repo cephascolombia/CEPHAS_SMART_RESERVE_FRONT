@@ -1,0 +1,41 @@
+:host {
+    display: block;
+    min-height: 100vh;
+    background-color: theme('colors.background');
+    background-image: radial-gradient(circle at 15% 50%, theme('colors.surface-container-high'), transparent 25%),
+                      radial-gradient(circle at 85% 30%, theme('colors.surface-container-low'), transparent 25%);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.glass-card {
+    background-color: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+/* Standardized form inputs based on style guide */
+.pro-input {
+    height: 44px;
+    border: 1px solid theme('colors.outline-variant');
+    transition: all 0.2s ease-in-out;
+}
+.pro-input:focus {
+    border-color: theme('colors.secondary');
+    box-shadow: 0 0 0 1px theme('colors.secondary');
+    outline: none;
+}
+
+.pro-btn-primary {
+    background-color: theme('colors.secondary');
+    color: theme('colors.on-secondary');
+    border-radius: theme('borderRadius.DEFAULT');
+    transition: background-color 0.2s;
+}
+.pro-btn-primary:hover {
+    background-color: theme('colors.on-secondary-fixed-variant');
+}
+.pro-btn-primary:active {
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+}
